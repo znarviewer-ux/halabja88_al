@@ -2,5 +2,8 @@
 #EXT-X-VERSION:3
 
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=5000000,RESOLUTION=1920x1080,QUALITY=fhd,FRAME-RATE=50,NAME="1080p FHD"
-http://siam33156879.com:80/live/589400454333/139696004034/293879.ts
+http://siam33156879.com:80/live/589400454333/139696004034/293879.m3u8
+
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=5000000,RESOLUTION=1280x720,QUALITY=fhd,FRAME-RATE=10,NAME="720p HD"
+https://ia600608.us.archive.org/30/items/testscreentv/testscreen.mp4
 تكایه‌ ئه‌م كه‌ناڵانه‌ تایبه‌ت به‌ ئه‌كاونتی هه‌له‌بجه‌ 88 كه‌س كۆپی نه‌كات له ئه‌بی دیكه‌ دایبنێت به‌ بچه‌وانه‌وه‌ ده‌توانین كه‌ناڵه‌كه‌ بگۆڕین
