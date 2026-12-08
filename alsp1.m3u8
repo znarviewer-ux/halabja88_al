@@ -2,4 +2,4 @@
 #EXT-X-VERSION:3
 
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=2500000,RESOLUTION=1280x720,QUALITY=fhd,FRAME-RATE=25,NAME="720p HD"
-http://restreamott.xyz:80/live/restreamtreetv/Arenatomas11/1024210.ts
+http://31.43.191.125:8080/live/restream/restream/844.m3u8
